@@ -1,0 +1,717 @@
+@import url("https://fonts.googleapis.com/css2?family=Encode+Sans+Expanded:wght@100;200;300;400;500;600;700;800;900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap");
+* {
+  box-sizing: border-box;
+}
+
+.header-up__nav {
+  display: flex;
+  gap: 15px;
+  color: #24A3FF;
+  text-align: right;
+  font-family: "Montserrat";
+  font-size: 16px;
+  font-weight: 700;
+  display: none;
+}
+.header-up__nav__item {
+  padding-bottom: 5px;
+  border-bottom: transparent 3px solid;
+  transition: 0.4s all;
+}
+.header-up__nav__item__label__input {
+  display: none;
+}
+.header-up__nav__item__label__input:checked ~ .header-up__nav__item__label__text {
+  color: var(--Accent, #F0145A);
+  border-bottom: #F0145A 3px solid;
+}
+.header-up__nav__item__label__text {
+  transition: all 0.1s;
+}
+.header-up__nav__item:hover {
+  color: #1a7dc4;
+}
+.header-up__box {
+  font-family: "Montserrat";
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 15px;
+  background: var(--Grey-Bg, #F5F5FA);
+  align-items: center;
+}
+.header-up__box__orb {
+  display: none;
+}
+.header-up__box__text {
+  display: none;
+}
+.header-up__box__faceboock-icon {
+  display: none;
+}
+.header-up__box__language-box__label__input {
+  display: none;
+}
+.header-up__box__language-box__label__text {
+  color: var(--Grey-Text, #B3B3BA);
+  text-align: center;
+  font-family: "Montserrat";
+  font-size: 12px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
+  letter-spacing: 1px;
+  padding: 5px 7px;
+  border-radius: 8px;
+  transition: 0.4s all;
+}
+.header-up__box__language-box__label__input:checked ~ .header-up__box__language-box__label__text {
+  background: #F0145A;
+  color: #fff;
+}
+.header-up__box__text {
+  color: var(--Grey-Text, #B3B3BA);
+  text-align: right;
+  font-family: "Montserrat";
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+}
+.header-up__box__number {
+  color: var(--Grey-Text, #B3B3BA);
+  text-align: right;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.header-under {
+  padding: 15px 15px 10px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 4px;
+}
+.header-under--copy {
+  display: none;
+}
+.header-under__burger-menu {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+.header-under__burger-menu__svg-menu {
+  align-self: end;
+  justify-self: end;
+}
+.header-under__burger-menu__svg-menu > rect {
+  display: none;
+}
+.header-under__burger-menu__checkbox:active ~ .header-under__burger-menu__svg-menu > rect {
+  display: block;
+}
+.header-under__burger-menu__checkbox:checked ~ .header-under__burger-menu__table {
+  display: flex;
+}
+.header-under__burger-menu__checkbox {
+  display: none;
+}
+.header-under__burger-menu__table {
+  display: none;
+  flex-direction: column;
+  gap: 20px;
+  padding: 12px;
+  position: absolute;
+  right: -5px;
+  top: -5px;
+  background-color: #FFF;
+  border-radius: 12px 12px 0 0;
+}
+.header-under__burger-menu__table__esc {
+  align-self: end;
+}
+.header-under__burger-menu__table__list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  width: 359px;
+}
+.header-under__burger-menu__table__list__item:active {
+  background: #E6E6F0;
+}
+.header-under__burger-menu__table__list__item {
+  background: #F5F5FA;
+  border-radius: 12px;
+  padding: 7px;
+  color: #000;
+}
+.header-under__burger-menu__table__list__item__label {
+  display: flex;
+  justify-content: center;
+}
+.header-under__burger-menu__table__list__item__label__text {
+  text-align: center;
+  color: #24A3FF;
+  text-align: center;
+  font-family: "Montserrat";
+  font-size: 24px;
+  font-weight: 700;
+}
+.header-under__burger-menu__table__list__item__label__input:checked ~ .header-under__burger-menu__table__list__item__label__text {
+  color: #F0145A;
+}
+.header-under__burger-menu__table__list__item__label__input {
+  display: none;
+}
+.header-under__section1 {
+  display: flex;
+  gap: 4px;
+}
+.header-under__section1__2svg-box {
+  display: flex;
+  flex-direction: column;
+  gap: 3.47px;
+}
+.header-under__section1__text {
+  color: var(--Main-Regular, #323264);
+  font-family: "Montserrat";
+  font-size: 20px;
+  font-weight: 400;
+}
+
+.header__nav {
+  display: flex;
+  gap: 15px;
+  color: var(--Active-Regular, #24A3FF);
+  text-align: right;
+  font-family: "Montserrat";
+  font-size: 16px;
+  font-weight: 700;
+  display: none;
+}
+.header__nav__item {
+  padding-bottom: 5px;
+  border-bottom: transparent 3px solid;
+  transition: 0.4s all;
+}
+.header__nav__item__label__input {
+  display: none;
+}
+.header__nav__item__label__input:checked ~ .header__nav__item__label__text {
+  color: var(--Accent, #F0145A);
+  border-bottom: #F0145A 3px solid;
+}
+.header__nav__item__label__text {
+  transition: all 0.1s;
+}
+.header__nav__item:hover {
+  color: #1a7dc4;
+}
+
+.intro {
+  padding: 0 30px;
+  margin-top: 30px;
+  gap: 30px;
+  display: flex;
+  flex-direction: column;
+}
+.intro__introduction {
+  gap: 28px;
+  display: flex;
+  flex-direction: column;
+}
+.intro__introduction__text1 {
+  font-family: "Montserrat";
+  font-size: 30px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
+  background: var(--Gradient-Red-Text, linear-gradient(90deg, #F0145A 0.84%, #EF8080 99.96%));
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+.intro__introduction__text2 {
+  color: var(--Basic-Black, #000);
+  font-family: "Montserrat";
+  font-size: 19px;
+  font-weight: 400;
+  line-height: 30px; /* 157.895% */
+}
+.intro__advantage {
+  padding-left: 34px;
+  border-left: 4px solid #E6E6F0;
+}
+.intro__advantage__flag-box {
+  gap: 10px;
+}
+.intro__advantage__flag-box__flag {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.intro__advantage__flag-box__flag__text {
+  text-align: center;
+  font-family: "Montserrat";
+  font-size: 36px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
+  background: var(--Gradient-Red-Text, linear-gradient(90deg, #F0145A 0.84%, #EF8080 99.96%));
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+.intro__advantage__flag-box__text {
+  color: var(--Main-Regular, #323264);
+  font-family: "Montserrat";
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+  align-self: stretch;
+}
+.intro__advantage__puck-box {
+  gap: 10px;
+  margin-top: 40px;
+}
+.intro__advantage__puck-box__puck {
+  display: flex;
+  align-items: center;
+  gap: 11.44px;
+}
+.intro__advantage__puck-box__puck__text {
+  text-align: center;
+  font-family: "Montserrat";
+  font-size: 36px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
+  background: var(--Gradient-Red-Text, linear-gradient(90deg, #F0145A 0.84%, #EF8080 99.96%));
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+.intro__advantage__puck-box__text {
+  color: var(--Main-Regular, #323264);
+  font-family: "Montserrat";
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+  align-self: stretch;
+}
+.intro__advantage__star-box {
+  margin-top: 40px;
+  gap: 10px;
+}
+.intro__advantage__star-box__star {
+  gap: 8px;
+  display: flex;
+  align-items: center;
+}
+.intro__advantage__star-box__star__text {
+  text-align: center;
+  font-family: "Montserrat";
+  font-size: 36px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
+  background: var(--Gradient-Red-Text, linear-gradient(90deg, #F0145A 0.84%, #EF8080 99.96%));
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+.intro__advantage__star-box__text {
+  color: var(--Main-Regular, #323264);
+  font-family: "Montserrat";
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+  align-self: stretch;
+}
+
+.more {
+  margin-top: 30px;
+  padding: 0 30px 60px;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+.more__text1 {
+  color: var(--Basic-Black, #000);
+  font-family: "Montserrat";
+  font-size: 19px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 30px;
+}
+.more__text2 {
+  font-family: "Montserrat";
+  font-size: 30px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
+  background: var(--Gradient-Red-Text, linear-gradient(90deg, #F0145A 0.84%, #EF8080 99.96%));
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.intro-image {
+  margin-top: 30px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.intro-image__img {
+  width: 100%;
+  height: auto;
+}
+.intro-image__text {
+  position: absolute;
+  color: var(--Basic-White, #FFF);
+  text-align: center;
+  text-shadow: 0 15px 30px rgba(40, 40, 86, 0.8);
+  font-family: Montserrat;
+  font-size: 36px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
+  letter-spacing: 13px;
+  text-transform: uppercase;
+  opacity: 0.8;
+}
+
+footer {
+  display: flex;
+  align-items: center;
+  background: #f5f5fa;
+  flex-direction: column;
+  padding: 0 30px 30px;
+}
+footer .footer__line {
+  height: 2px;
+  width: 100%;
+  background: #E6E6F0;
+  margin-bottom: 30px;
+}
+
+.footer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.footer__box1 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 21px;
+}
+.footer__box1__orb {
+  display: none;
+}
+.footer__box1__text1 {
+  color: var(--Main-Regular, #323264);
+  font-family: "Montserrat";
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+}
+.footer__box1 {
+  color: var(--Active-Regular, #24A3FF);
+  font-family: "Montserrat";
+  font-size: 12px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+.footer__box2 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  margin-top: 10px;
+}
+.footer__box2__orb {
+  display: none;
+}
+.footer__box2__text1 {
+  color: var(--Main-Alt, #46466E);
+  text-align: right;
+  font-family: "Montserrat";
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
+}
+.footer__box2__text2 {
+  color: var(--Active-Regular, #24A3FF);
+  font-family: "Montserrat";
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
+}
+.footer__text {
+  color: var(--Grey-Text, #B3B3BA);
+  text-align: center;
+  font-family: "Montserrat";
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+  margin-top: 30px;
+}
+.footer__text--copy {
+  position: absolute;
+  right: 60px;
+  margin-top: 30px;
+  display: none;
+}
+
+.achievements {
+  display: flex;
+  flex-direction: column;
+  border-radius: 12px;
+  background: #f5f5fa;
+  gap: 30px;
+  padding: 30px 60px;
+  align-items: center;
+}
+.achievements__text {
+  color: var(--Main-Regular, #323264);
+  text-align: center;
+  font-family: "Montserrat";
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+.achievements__cards {
+  display: flex;
+  gap: 40px;
+}
+.achievements__cards__item {
+  border-radius: 12px;
+  background: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 255px;
+  padding: 24.4px 0 25.6px;
+  display: none;
+}
+.achievements__cards__item__img1 {
+  width: 53.33333px;
+  height: 40px;
+}
+.achievements__cards__item__img2 {
+  width: 106px;
+  height: 40px;
+}
+.achievements__cards__item__img3 {
+  width: 130px;
+  height: 40px;
+}
+.achievements__cards__item__img4 {
+  width: 110.667px;
+  height: 40px;
+}
+.achievements__cards__item--mobile {
+  display: flex;
+}
+.achievements__radio-box {
+  display: flex;
+  gap: 14px;
+  align-self: center;
+}
+.achievements__radio-box__label__custom-radio {
+  width: 16px;
+  height: 16px;
+  background: #24A3FF;
+  border-radius: 50%;
+  opacity: 0.2;
+  transition: 0.4s;
+}
+.achievements__radio-box__label__custom-radio:hover {
+  opacity: 0.6;
+}
+.achievements__radio-box__label__input {
+  display: none;
+}
+.achievements__radio-box__label__input:checked ~ .achievements__radio-box__label__custom-radio {
+  opacity: 1;
+}
+
+@media screen and (min-width: 768px) {
+  header {
+    padding: 50px 60px 0;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+  }
+  .header-up__box {
+    justify-content: start;
+    gap: 6px;
+    align-items: center;
+    padding: 0;
+    background: #fff;
+  }
+  .header-up__box__orb {
+    display: block;
+  }
+  .header-up__box__text {
+    display: block;
+  }
+  .header-up__box__faceboock-icon {
+    display: block;
+  }
+  .header-under {
+    padding: 0;
+  }
+  .header-under__burger-menu__svg-menu {
+    display: none;
+  }
+  .header__nav {
+    display: flex;
+  }
+  .intro {
+    padding: 0 60px;
+    margin-top: 60px;
+  }
+  .intro-image {
+    margin-top: 60px;
+  }
+  .more {
+    padding: 0 60px 60px;
+    margin-top: 60px;
+  }
+  .achievements {
+    text-align: start;
+    justify-content: space-between;
+  }
+  .achievements__cards {
+    width: 100%;
+  }
+  .achievements__cards__item {
+    width: 100%;
+    display: flex;
+  }
+  .achievements__radio-box__label--mobile {
+    display: none;
+  }
+  footer {
+    padding-left: 60px;
+    padding-right: 60px;
+  }
+  .footer {
+    align-items: start;
+  }
+  .footer__box1 {
+    flex-direction: row;
+  }
+  .footer__box1__orb {
+    display: block;
+  }
+  .footer__box2 {
+    margin-top: 0;
+    flex-direction: row;
+  }
+  .footer__box2__orb {
+    display: block;
+  }
+  .footer__text {
+    align-self: center;
+  }
+}
+@media screen and (min-width: 1024px) {
+  .more {
+    flex-direction: row;
+    gap: 60px;
+  }
+  .more__text1 {
+    flex-shrink: 1.7;
+  }
+  footer {
+    align-items: start;
+  }
+  .footer__text {
+    display: none;
+  }
+  .footer__text--copy {
+    display: block;
+  }
+  .intro {
+    flex-direction: row;
+  }
+  .intro__advantage {
+    flex-shrink: 0.4;
+  }
+  header {
+    flex-direction: row;
+    justify-content: space-between;
+  }
+  header > .header__nav {
+    display: none;
+  }
+  header .header-up {
+    gap: 16px;
+    display: flex;
+    flex-direction: column;
+    align-items: end;
+  }
+  header .header-up__nav {
+    display: flex;
+  }
+  header .header-under {
+    display: none;
+  }
+  header .header-under--copy {
+    display: flex;
+    margin-bottom: auto;
+  }
+  .achievements__cards__item__img1 {
+    width: 80px;
+    height: 60px;
+  }
+  .achievements__cards__item__img2 {
+    width: 159px;
+    height: 60px;
+  }
+  .achievements__cards__item__img3 {
+    width: 195px;
+    height: 60px;
+  }
+  .achievements__cards__item__img4 {
+    width: 166px;
+    height: 60px;
+  }
+}
+@media screen and (min-width: 1920px) {
+  header {
+    padding: 50px 160px 0;
+  }
+  .more {
+    padding-left: 180px;
+    padding-right: 180px;
+  }
+  .intro {
+    padding-left: 180px;
+    padding-right: 180px;
+  }
+  .achievements {
+    padding-left: 160px;
+    padding-right: 160px;
+  }
+  footer {
+    padding-left: 160px;
+    padding-right: 160px;
+  }
+}/*# sourceMappingURL=about.css.map */

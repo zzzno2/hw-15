@@ -1,0 +1,446 @@
+@import url("https://fonts.googleapis.com/css2?family=Encode+Sans+Expanded:wght@100;200;300;400;500;600;700;800;900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap");
+* {
+  box-sizing: border-box;
+}
+
+.header-up__nav {
+  display: flex;
+  gap: 15px;
+  color: #24A3FF;
+  text-align: right;
+  font-family: "Montserrat";
+  font-size: 16px;
+  font-weight: 700;
+  display: none;
+}
+.header-up__nav__item {
+  padding-bottom: 5px;
+  border-bottom: transparent 3px solid;
+  transition: 0.4s all;
+}
+.header-up__nav__item__label__input {
+  display: none;
+}
+.header-up__nav__item__label__input:checked ~ .header-up__nav__item__label__text {
+  color: var(--Accent, #F0145A);
+  border-bottom: #F0145A 3px solid;
+}
+.header-up__nav__item:hover {
+  color: #1a7dc4;
+}
+.header-up__box {
+  font-family: "Montserrat";
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 15px;
+  background: var(--Grey-Bg, #F5F5FA);
+  align-items: center;
+}
+.header-up__box__orb {
+  display: none;
+}
+.header-up__box__text {
+  display: none;
+}
+.header-up__box__faceboock-icon {
+  display: none;
+}
+.header-up__box__language-box__label__input {
+  display: none;
+}
+.header-up__box__language-box__label__text {
+  color: var(--Grey-Text, #B3B3BA);
+  text-align: center;
+  font-family: "Montserrat";
+  font-size: 12px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
+  letter-spacing: 1px;
+  padding: 5px 7px;
+  border-radius: 8px;
+  transition: 0.4s all;
+}
+.header-up__box__language-box__label__input:checked ~ .header-up__box__language-box__label__text {
+  background: #F0145A;
+  color: #fff;
+}
+.header-up__box__language-box__label__text {
+  transition: all 0.4s;
+}
+.header-up__box__text {
+  color: var(--Grey-Text, #B3B3BA);
+  text-align: right;
+  font-family: "Montserrat";
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+}
+.header-up__box__number {
+  color: var(--Grey-Text, #B3B3BA);
+  text-align: right;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.header-under {
+  padding: 15px 15px 10px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 4px;
+}
+.header-under--copy {
+  display: none;
+}
+.header-under__section1 {
+  display: flex;
+  gap: 4px;
+}
+.header-under__section1__2svg-box {
+  display: flex;
+  flex-direction: column;
+  gap: 3.46px;
+}
+.header-under__section1__text {
+  color: var(--Main-Regular, #323264);
+  font-family: "Montserrat";
+  font-size: 20px;
+  font-weight: 400;
+}
+.header-under__section1__svg-menu {
+  align-self: end;
+  justify-self: end;
+}
+
+.header__nav {
+  display: flex;
+  gap: 15px;
+  color: var(--Active-Regular, #24A3FF);
+  text-align: right;
+  font-family: "Montserrat";
+  font-size: 16px;
+  font-weight: 700;
+  display: none;
+}
+.header__nav__item {
+  padding-bottom: 5px;
+  border-bottom: transparent 3px solid;
+  transition: 0.4s all;
+}
+.header__nav__item__label__input {
+  display: none;
+}
+.header__nav__item__label__input:checked ~ .header__nav__item__label__text {
+  color: var(--Accent, #F0145A);
+  border-bottom: #F0145A 3px solid;
+}
+.header__nav__item__label__text {
+  transition: 0.1s all;
+}
+.header__nav__item:hover {
+  color: #1a7dc4;
+}
+
+.first-text {
+  font-family: "Montserrat";
+  font-size: 30px;
+  font-weight: 700;
+  background: var(--Gradient-Red-Text, linear-gradient(90deg, #F0145A 0.84%, #EF8080 99.96%));
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  padding: 0 30px;
+  margin-top: 30px;
+}
+
+.team {
+  padding: 0 30px;
+  margin-top: 30px;
+  display: grid;
+  grid-gap: 30px;
+  grid-template-rows: 1fr;
+  align-items: center;
+}
+.team__card {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  position: relative;
+}
+.team__card__img {
+  height: 300px;
+  border-radius: 12px;
+  -o-object-fit: contain;
+     object-fit: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+}
+.team__card__img--1 {
+  background-image: url("../img/team/Team-1.jpg");
+}
+.team__card__img--2 {
+  background-image: url("../img/team/Team-2.jpg");
+}
+.team__card__img--3 {
+  background-image: url("../img/team/Team-3.jpg");
+}
+.team__card__img--4 {
+  background-image: url("../img/team/Team-4.jpg");
+}
+.team__card__img--5 {
+  background-image: url("../img/team/Team-5.jpg");
+}
+.team__card__img--6 {
+  background-image: url("../img/team/Team-6.jpg");
+}
+.team__card__text-box {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  position: relative;
+}
+.team__card__text-box__text1 {
+  color: var(--Main-Regular, #323264);
+  font-family: "Montserrat";
+  font-size: 16px;
+  font-weight: 700;
+}
+.team__card__text-box__text2 {
+  color: var(--Grey-Text, #B3B3BA);
+  font-family: "Montserrat";
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 22px;
+}
+.team__card__text-box > a > svg {
+  position: absolute;
+  top: 0;
+  right: 0;
+}
+.team__card__text-box > a > svg > path {
+  transition: 0.4s all;
+}
+.team__card__text-box > a > svg:hover > path {
+  stroke: #F0145A;
+}
+
+footer {
+  display: flex;
+  align-items: center;
+  background: #f5f5fa;
+  flex-direction: column;
+  padding: 30px;
+  margin-top: 60px;
+  position: relative;
+}
+
+.footer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.footer__box1 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 21px;
+}
+.footer__box1__orb {
+  display: none;
+}
+.footer__box1__text1 {
+  color: var(--Main-Regular, #323264);
+  font-family: "Montserrat";
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+}
+.footer__box1__text2 {
+  color: var(--Active-Regular, #24A3FF);
+  font-family: "Montserrat";
+  font-size: 12px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+.footer__box2 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  margin-top: 10px;
+}
+.footer__box2__orb {
+  display: none;
+}
+.footer__box2__text1 {
+  color: var(--Main-Alt, #46466E);
+  text-align: right;
+  font-family: "Montserrat";
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
+}
+.footer__box2__text2 {
+  color: var(--Active-Regular, #24A3FF);
+  font-family: "Montserrat";
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
+}
+.footer__text {
+  color: var(--Grey-Text, #B3B3BA);
+  text-align: center;
+  font-family: "Montserrat";
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+  margin-top: 30px;
+}
+.footer__text--copy {
+  position: absolute;
+  right: 60px;
+  top: 0px;
+  display: none;
+}
+
+@media screen and (min-width: 768px) {
+  header {
+    padding: 50px 60px 0;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+  }
+  .header-up__box {
+    justify-content: start;
+    gap: 6px;
+    align-items: center;
+    padding: 0;
+    background: #fff;
+  }
+  .header-up__box__orb {
+    display: block;
+  }
+  .header-up__box__text {
+    display: block;
+  }
+  .header-up__box__faceboock-icon {
+    display: block;
+  }
+  .header-under {
+    padding: 0;
+  }
+  .header-under__svg-menu {
+    display: none;
+  }
+  .header__nav {
+    display: flex;
+  }
+  .first-text {
+    margin-top: 60px;
+    padding: 0 60px;
+  }
+  .team {
+    margin-top: 60px;
+    gap: 60px;
+    padding-left: 60px;
+    padding-right: 60px;
+    grid-template-rows: repeat(3, 1fr);
+    grid-template-columns: 1fr 1fr;
+  }
+  footer {
+    padding-left: 60px;
+    padding-right: 60px;
+  }
+  .footer {
+    align-items: start;
+  }
+  .footer__box1 {
+    flex-direction: row;
+  }
+  .footer__box1__orb {
+    display: block;
+  }
+  .footer__box2 {
+    margin-top: 0;
+    flex-direction: row;
+  }
+  .footer__box2__orb {
+    display: block;
+  }
+  .footer__text {
+    align-self: center;
+  }
+}
+@media screen and (min-width: 1024px) {
+  header {
+    flex-direction: row;
+    justify-content: space-between;
+  }
+  header > .header__nav {
+    display: none;
+  }
+  header .header-up {
+    gap: 16px;
+    display: flex;
+    flex-direction: column;
+    align-items: end;
+  }
+  header .header-up__nav {
+    display: flex;
+  }
+  header .header-under {
+    display: none;
+  }
+  header .header-under--copy {
+    display: flex;
+    margin-bottom: auto;
+  }
+  .first-text {
+    padding: 0 180px;
+  }
+  .team {
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+  }
+  footer {
+    align-items: start;
+  }
+  .footer__text {
+    display: none;
+  }
+  .footer__text--copy {
+    display: block;
+  }
+}
+@media screen and (min-width: 1920px) {
+  header {
+    padding: 50px 160px 0;
+  }
+  footer {
+    padding-left: 160px;
+    padding-right: 160px;
+  }
+  .first-text {
+    padding: 0 280px;
+  }
+  .team {
+    padding: 0 160px;
+  }
+  .team__card__img {
+    width: 393.33334px;
+  }
+  .footer__text--copy {
+    right: 160px;
+  }
+}/*# sourceMappingURL=team.css.map */
